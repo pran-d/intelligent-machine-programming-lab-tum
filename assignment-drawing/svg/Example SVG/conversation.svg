@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Uploaded to: SVG Repo, www.svgrepo.com, Generator: SVG Repo Mixer Tools -->
+
+<svg
+   width="800px"
+   height="800px"
+   viewBox="0 0 1024 1024"
+   class="icon"
+   version="1.1"
+   id="svg4012"
+   sodipodi:docname="conversation-svgrepo-com.svg"
+   inkscape:version="1.1.2 (0a00cf5339, 2022-02-04)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs4016" />
+  <sodipodi:namedview
+     id="namedview4014"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:pageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     showgrid="false"
+     inkscape:zoom="0.9775"
+     inkscape:cx="399.48849"
+     inkscape:cy="399.48849"
+     inkscape:window-width="1850"
+     inkscape:window-height="1016"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg4012" />
+  <path
+     d="m 662.47842,678.18017 v -445.6819 l 83.80277,-22.52431 v -90.97077 h -21.81847 v 68.75843 l -61.9843,16.65925 -233.01138,62.5814 -0.19835,330.68936 h 21.81847 l 0.14877,-308.47702 52.51309,-14.10109 v 323.13966 z m -21.81847,-40.55624 -48.89322,-24.64572 v -361.4497 l 48.89322,-13.16518 z M 525.5675,269.31086 583.83274,253.64991 V 608.98498 L 525.5675,579.6597 Z"
+     fill="#39393a"
+     id="path4006"
+     style="stroke-width:0.556235" />
+  <path
+     d="m 409.13534,315.9157 c 0,17.90714 -11.55388,32.44499 -25.78547,32.44499 -14.2316,0 -25.78547,-14.53785 -25.78547,-32.44499 0,-17.90715 11.55387,-32.445 25.78547,-32.445 14.23159,0 25.78547,14.53785 25.78547,32.445 m 9.91748,0 c 0,-24.77051 -15.96715,-44.92384 -35.70295,-44.92384 -19.7358,0 -35.70296,20.09094 -35.70296,44.92384 0,24.83289 15.96716,44.92383 35.70296,44.92383 19.7358,0 35.70295,-20.15333 35.70295,-44.92383 z m -9.91748,222.37298 c 0,17.90715 -11.55388,32.44499 -25.78547,32.44499 -14.2316,0 -25.78547,-14.53785 -25.78547,-32.44499 0,-17.90714 11.55387,-32.44498 25.78547,-32.44498 14.23159,0 25.78547,14.53785 25.78547,32.44498 m 9.91748,0 c 0,-24.77051 -15.96715,-44.92384 -35.70295,-44.92384 -19.7358,0 -35.70296,20.09095 -35.70296,44.92384 0,24.7705 15.96716,44.92385 35.70296,44.92385 19.7358,0 35.70295,-20.15334 35.70295,-44.92385 z M 661.13871,360.77713 v 9.98307 H 546.04626 v -9.98307 z m 0,127.59617 v 9.98308 H 546.04626 v -9.98308 z"
+     fill="#e73b37"
+     id="path4008"
+     style="stroke-width:0.556235" />
+  <path
+     d="m 445.73947,397.50618 -7.93399,2.1214 z"
+     fill="#343535"
+     id="path4010"
+     style="stroke-width:0.556235" />
+</svg>

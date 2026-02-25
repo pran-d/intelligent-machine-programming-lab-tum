@@ -1,0 +1,22 @@
+<library path="franka_erasing_controllers">
+
+    <class name="franka_erasing_controllers/MoveToStartExampleController"
+           type="franka_erasing_controllers::MoveToStartExampleController" base_class_type="controller_interface::ControllerInterface">
+        <description>
+            The move to start example controller moves the robot into default pose.
+        </description>
+    </class>
+
+    <class name="franka_erasing_controllers/JointImpedanceErasingControllerTeach"
+           type="franka_erasing_controllers::JointImpedanceErasingControllerTeach" base_class_type="controller_interface::ControllerInterface">
+        <description>
+            Group 1 Implementation for Impendence Control recording.
+        </description>
+    </class>
+    <class name="franka_erasing_controllers/JointImpedanceErasingControllerExec"
+           type="franka_erasing_controllers::JointImpedanceErasingControllerExec" base_class_type="controller_interface::ControllerInterface">
+        <description>
+            Group 1 Implementation for Impendence Control executing.
+        </description>
+    </class>
+</library>
